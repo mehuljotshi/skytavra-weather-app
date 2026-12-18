@@ -1,6 +1,25 @@
 # SkyTavra
 
-SkyTavra is a responsive current-weather app. It opens on Delhi, India, supports worldwide city searches, and explains the weather in everyday language. The expandable response viewer lets you compare each reading with the JSON that supplied it.
+[**Try SkyTavra live ↗**](https://skytavra.vercel.app/) · [Product case study](docs/case-study.md) · [Phone screenshot](docs/mobile.jpg)
+
+Check the weather in a city, see how it might feel, and inspect the data behind the answer. SkyTavra pairs current conditions from WeatherAPI with a short explanation based on temperature, humidity and wind.
+
+[![SkyTavra desktop view showing Delhi weather, the Moderate label and five weather readings](docs/desktop.jpg)](https://skytavra.vercel.app/)
+
+## Try it in a minute
+
+1. Choose **Mumbai** or search for **London, UK**. Check the country and observation time.
+2. Switch between **°C** and **°F**. The reading changes units while the mood stays the same.
+3. Open **Explore API Response** and choose **Formatted JSON**. Compare the temperature with the value in `current.temp_c`.
+
+The mood describes thermal comfort. It does not account for haze, rain or air quality.
+
+<details>
+<summary>View the mobile layout</summary>
+
+<img src="docs/mobile.jpg" alt="Mumbai on a phone-width screen with a horizontal city list and weather details" width="320">
+
+</details>
 
 ## Features
 
